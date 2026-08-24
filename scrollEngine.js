@@ -31,9 +31,9 @@ export class ScrollEngine {
     return `/frames/ezgif-frame-${pad}.jpg`;
   }
 
-  async init() {
+  init() {
     this.handleResize();
-    await this.preloadFrames();
+    this.preloadFrames();
     this.startRenderLoop();
   }
 
