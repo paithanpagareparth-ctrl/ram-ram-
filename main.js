@@ -1,7 +1,7 @@
 // Main Application Entry Point with Scroll Reveals & Button Micro-Animations
 import { ScrollEngine } from './scrollEngine.js';
 
-document.addEventListener('DOMContentLoaded', () => {
+function initApp() {
   // Initialize Core 60FPS Scroll Engine
   const engine = new ScrollEngine({
     canvasId: 'hero-canvas',
@@ -54,4 +54,10 @@ document.addEventListener('DOMContentLoaded', () => {
       btn.style.setProperty('--mouse-y', `${y}px`);
     });
   });
-});
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initApp);
+} else {
+  initApp();
+}

@@ -28,7 +28,7 @@ export class ScrollEngine {
 
   getFramePath(index) {
     const pad = String(index + 1).padStart(3, '0');
-    return `frames/ezgif-frame-${pad}.jpg`;
+    return `/frames/ezgif-frame-${pad}.jpg`;
   }
 
   async init() {
